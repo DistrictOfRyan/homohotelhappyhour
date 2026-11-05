@@ -6,7 +6,7 @@ __pycache__/
 .impeccable/
 
 # Secrets - never commit (token exposure)
-social/meta_api_config.json
+social/meta_api_config.json*
 social/data/
 
 # Local campaign automation system (contains contact emails + business materials - keep local)
