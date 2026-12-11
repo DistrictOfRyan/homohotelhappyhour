@@ -17,3 +17,6 @@ social/meetup_profile_login.py
 social/post_thisfriday.py
 social/post_campbell.py
 social/MEETUP_SETUP.md
+
+# Netlify build output (build_public.py)
+public/

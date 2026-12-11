@@ -1,0 +1,9 @@
+# Publishing homohotelhappyhour.com (2026-12-11).
+# A push to main runs .github/workflows/publish.yml, which calls a Netlify build hook. Netlify then
+# runs build_public.py and publishes ONLY public/ (never social/). Builds that a hook did not start
+# (plain Git-triggered ones) are skipped, so each push publishes once.
+# Manual publish from William's PC still works: python C:/Users/willi/.claude/scripts/hhhh_deploy.py
+[build]
+  command = "python3 build_public.py"
+  publish = "public"
+  ignore  = "test -z \"$INCOMING_HOOK_URL\""

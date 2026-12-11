@@ -1,0 +1,18 @@
+# Publish the site when anyone pushes to main (Kevin or Ryan), with no Netlify login needed.
+# Calls a Netlify build hook (stored as the NETLIFY_BUILD_HOOK repo secret). Netlify runs
+# build_public.py and publishes about a minute later. Run it by hand from the Actions tab too.
+name: Publish site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask Netlify to build and publish main
+        env:
+          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "NETLIFY_BUILD_HOOK secret is missing"; exit 1; fi
+          curl -fsS -X POST -d '{}' "$HOOK" && echo "Netlify build requested for ${GITHUB_SHA::7}"
