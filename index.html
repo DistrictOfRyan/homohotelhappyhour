@@ -56,7 +56,7 @@
           "startTime": "18:00:00",
           "endTime": "20:00:00",
           "scheduleTimezone": "America/Chicago",
-          "exceptDate": "2026-09-04"
+          "exceptDate": ["2026-09-04", "2027-01-01"]
         },
         "location": {
           "@type": "City",
@@ -70,6 +70,39 @@
           "url": "https://www.facebook.com/profile.php?id=61589412247344&sk=events"
         },
         "organizer": { "@id": "https://homohotelhappyhour.com/#organization" }
+      },
+      {
+        "@type": "Event",
+        "@id": "https://homohotelhappyhour.com/#event-2027-01-08",
+        "name": "New Year at The Campbell: Homo Hotel Happy Hour",
+        "description": "Tulsa's free LGBTQIA+ happy hour, moved to the second Friday because of New Year's Day. Charity raffle benefiting QueerLit Collective, with prizes donated by Tulsa Symphony Orchestra, American Solera, and The Campbell Hotel, plus a business-card networking table open to anyone.",
+        "startDate": "2027-01-08T18:00:00-06:00",
+        "endDate": "2027-01-08T20:00:00-06:00",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "isAccessibleForFree": true,
+        "image": "https://homohotelhappyhour.com/photos/2026-09-announce-feed.png",
+        "location": {
+          "@type": "Place",
+          "name": "The Campbell Hotel",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "2636 E 11th St",
+            "addressLocality": "Tulsa",
+            "addressRegion": "OK",
+            "addressCountry": "US"
+          }
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-14",
+          "url": "https://homohotelhappyhour.com/#next-event"
+        },
+        "organizer": { "@id": "https://homohotelhappyhour.com/#organization" },
+        "superEvent": { "@id": "https://homohotelhappyhour.com/#event-series" }
       },
       {
         "@type": "FAQPage",
